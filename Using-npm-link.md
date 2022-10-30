@@ -1,5 +1,3 @@
-# Using npm link
-
 There are sometimes when you want to develop a real create react app then you want to make changes in the library to test the changes in the react app. For this, you need to use the npm link.
 
 1. Create a testing create-react-app inside the examples folder
