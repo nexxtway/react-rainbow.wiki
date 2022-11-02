@@ -2,7 +2,7 @@ There are sometimes when you want to develop a real create react app then you wa
 
 1. Create a testing create-react-app inside the examples folder
 2. Inside testing folder run:
-```yarn add @rainbow-modules/hooks styled-components react-rainbow-components```
+```yarn add @rainbow-modules/hooks @rainbow-modules/app @rainbow-modules/validation styled-components react-rainbow-components```
 3. Inside the root folder do the following:
 - yarn install
 - yarn clean
